@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Andreine Tendencia - Portfolio</title>
+    <meta name="description" content="Andreine Tendencia - BSIT student, front-end developer and problem solver" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">
+          Andreine Tendencia
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#projects">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero hero-gradient">
+        <div class="container hero-content">
+          <h1>Hi, I'm <span class="accent">Andreine Tendencia</span>.</h1>
+          <p class="subtitle">BSIT student, front-end developer and good with problem solving.</p>
+          <a class="btn primary cta" href="#contact">Hire Me</a>
+        </div>
+      </section>
+
+      <section id="about" class="section light">
+        <div class="container">
+          <div class="card card--light about-card">
+            <div class="about-media">
+              <img src="andreine.jpg" alt="Andreine Tendencia professional photo" />
+            </div>
+            <div class="about-body">
+              <h2 class="section-title on-light">About Me</h2>
+              <p class="on-light">
+                Hello! I'm Andreine Tendencia, 21 years old from Brgy. Tuntungin Putho, Los Baños, Laguna. 
+                I'm a BSIT student focused on building with web technologies. 
+                In my free time, I enjoy singing, playing guitar, dancing, basketball, and mobile games.
+              </p>
+              <h3>Personal Info</h3>
+              <ul class="pill-list on-light" aria-label="Personal Information">
+                <li>Birthday: June 01, 2004</li>
+                <li>Sports: Basketball</li>
+              </ul>
+              <h2>Skills</h2>
+              <ul class="pill-list on-light" aria-label="Technical Skills">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section light">
+        <div class="container">
+          <div class="card card--light work-card">
+            <h2 class="section-title on-light" style="margin:0 0 8px;">My Project</h2>
+            <div class="work-media">
+              <img src="itso.png" alt="LSPU ITSO System preview" />
+            </div>
+            <div class="work-caption on-light">
+              <strong>LSPU ITSO System</strong>
+              <p>I was a part of the development team for the LSPU ITSO System and my role was to give ideas for the user interface.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section light">
+        <div class="container">
+          <div class="card contact-card">
+            <h2 class="section-title" style="margin:0 0 8px;">Contact Me</h2>
+            <ul class="contact-icons">
+              <li>
+                <a href="https://www.facebook.com/andreine.tendencia" aria-label="Facebook" title="Facebook">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                    <path d="M22 12.06C22 6.49 17.52 2 12 2S2 6.49 2 12.06c0 5.03 3.66 9.2 8.44 9.94v-7.03H7.9v-2.91h2.54V9.41c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.23.2 2.23.2v2.45h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.77l-.44 2.91h-2.33V22c4.78-.74 8.44-4.91 8.44-9.94Z"/>
+                  </svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/itsmeedeyyy?igsh=MWc4NGhkcXU3bTJrYw%3D%3D" aria-label="Instagram" title="Instagram">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                    <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6ZM17.8 6a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+            <p class="muted">Email: andreinetendencia@gmail.com</p>
+            <p class="muted">Location: Brgy. Tuntungin Putho, Los Baños, Laguna</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Andreine Tendencia. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
